@@ -1,23 +1,22 @@
 # Eric Wang
 
-Computer Science student at the University of Toronto focused on full-stack platforms, applied AI systems, and developer-facing engineering projects.
+CS student at the University of Toronto. I build AI systems from LLM agent platforms to model distillation and safe reinforcement learning.
 
-## Focus Areas
+## What I Work On
 
-- full-stack product engineering
-- Java and Spring backend systems
-- AI application architecture
-- data pipelines and automation
-- frontend UX for technical products
+- LLM agent architectures and RAG systems
+- Model distillation, evaluation, and inference optimization
+- Safe reinforcement learning
+- Full-stack AI application deployment
 
 ## Featured Projects
 
-
-- [`circuit-agent`](https://github.com/W-Kaski/circuit-agent) — Spring AI playground for RAG, tool-calling agents, and MCP
-- [`image-workspace`](https://github.com/W-Kaski/image-workspace) — team image collaboration platform with spaces, permissions, and analytics
+- [circuit-agent](https://github.com/W-Kaski/circuit-agent) — LLM agent platform with RAG + ReAct + MCP + SSE streaming
+- [NeuTTS-Express](https://github.com/BarryFutureman/NeuTTS-Express) — Expressive TTS via synthetic distillation ([Paper](https://www.anio.me/articles/synthetic-tts-expressive))
+- [sgps-safe-rl](https://github.com/Dream-ABC/sgps-safe-rl) — Policy stabilization for safe RL ([Paper](https://www.anio.me/articles/sgps))
+- [image-workspace](https://github.com/W-Kaski/image-workspace) — Collaborative cloud image platform with real-time editing
 
 ## Links
 
-- Portfolio: https://ek-flowity.site
+- Portfolio: https://www.anio.me/
 - LinkedIn: https://linkedin.com/in/-ericwang-
-- Email: mailto:ericwang7717@gmail.com
