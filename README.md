@@ -1,22 +1,22 @@
 # Eric Wang
 
-CS student at the University of Toronto. I build AI systems from LLM agent platforms to model distillation and safe reinforcement learning.
+CS student at the University of Toronto. I build ML engineering systems, LLM agents, model evaluation pipelines, and safe reinforcement learning experiments.
 
 ## What I Work On
 
-- LLM agent architectures and RAG systems
-- Model distillation, evaluation, and inference optimization
-- Safe reinforcement learning
-- Full-stack AI application deployment
+- QLoRA fine-tuning, Text-to-SQL evaluation, and LLM serving benchmarks
+- LLM agent architectures, RAG systems, tool calling, and streaming AI applications
+- Model distillation, evaluation design, and inference optimization
+- Safe reinforcement learning and research-oriented ablation studies
 
 ## Featured Projects
 
-- [circuit-agent](https://github.com/W-Kaski/circuit-agent) — LLM agent platform with RAG + ReAct + MCP + SSE streaming
+- [qwen-qlora-sql-benchmark](https://github.com/W-Kaski/qwen-qlora-sql-benchmark) — QLoRA fine-tuning, evaluation, and serving benchmark for Qwen2.5 Text-to-SQL
+- [circuit-agent](https://github.com/W-Kaski/circuit-agent) — Java-first LLM agent platform with RAG + ReAct + MCP + SSE streaming
 - [NeuTTS-Express](https://github.com/BarryFutureman/NeuTTS-Express) — Expressive TTS via synthetic distillation ([Paper](https://www.anio.me/articles/synthetic-tts-expressive))
 - [sgps-safe-rl](https://github.com/Dream-ABC/sgps-safe-rl) — Policy stabilization for safe RL ([Paper](https://www.anio.me/articles/sgps))
-- [image-workspace](https://github.com/W-Kaski/image-workspace) — Collaborative cloud image platform with real-time editing
 
 ## Links
 
-- Portfolio: https://www.anio.me/
+- Portfolio: https://www.anio.me/about
 - LinkedIn: https://linkedin.com/in/-ericwang-
