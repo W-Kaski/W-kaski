@@ -2,13 +2,6 @@
 
 CS student at the University of Toronto. I build ML engineering systems, LLM agents, model evaluation pipelines, and safe reinforcement learning experiments.
 
-## What I Work On
-
-- QLoRA fine-tuning, Text-to-SQL evaluation, and LLM serving benchmarks
-- LLM agent architectures, RAG systems, tool calling, and streaming AI applications
-- Model distillation, evaluation design, and inference optimization
-- Safe reinforcement learning and research-oriented ablation studies
-
 ## Featured Projects
 
 - [qwen-qlora-sql-benchmark](https://github.com/W-Kaski/qwen-qlora-sql-benchmark) — QLoRA fine-tuning, evaluation, and serving benchmark for Qwen2.5 Text-to-SQL
